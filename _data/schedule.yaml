@@ -300,7 +300,7 @@
     - 
       date: 2026-12-01
       title: Lecture 23 <br> Project Check in II
-      #slides: "slides/lecture24.pdf"
+      slides: "lecture23_activity.pdf"
       readings:
         -
           title: "Program Abstractions"
