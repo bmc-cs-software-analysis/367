@@ -312,7 +312,7 @@
       assignments: 
         -
             title: "HW9 - Symbolic Execution"
-            #url: "hws/HW09.html"
+            url: "hws/HW09.html"
             deadline: "2026-12-18"
         -
             title: "Practice Final Exam"
