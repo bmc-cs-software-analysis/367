@@ -320,7 +320,7 @@
     - 
       date: 2026-12-08
       title: Lecture 25 <br> Final Review.
-      #slides: "slides/lecture27.pdf"
+      slides: "slides/lecture25.pdf"
       readings: 
         -
           title: "Prompts are Programs"
